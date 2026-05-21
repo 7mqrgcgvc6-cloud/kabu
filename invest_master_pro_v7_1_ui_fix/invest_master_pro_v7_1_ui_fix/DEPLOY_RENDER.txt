@@ -1,0 +1,19 @@
+Render公開手順
+
+1. GitHubで新しいリポジトリ作成
+2. このフォルダの中身を全部アップロード
+3. Render.com → New → Web Service
+4. GitHubリポジトリを選択
+5. 設定:
+   - Environment: Python
+   - Build Command: pip install -r requirements.txt
+   - Start Command: gunicorn app:app
+6. Deploy
+7. 発行されたURLをスマホで開く
+8. iPhone: 共有 → ホーム画面に追加
+   Android: メニュー → アプリをインストール
+
+注意:
+- 無料Renderはアクセスがないとスリープします。
+- 本気運用はStarter以上推奨。
+- 価格はYahooChartAPI取得成功または手入力価格のみ表示します。

@@ -1,0 +1,567 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>INVEST MASTER PRO v6.1</title>
+<link rel="manifest" href="/manifest.json">
+<meta name="theme-color" content="#1268ff">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="INVEST PRO">
+<style>
+:root{
+  --bg:#f4f7fb;--card:#fff;--line:#dfe7f1;--text:#07142b;--muted:#66768f;
+  --blue:#1268ff;--red:#e60012;--green:#008f45;--orange:#f39800;--shadow:0 10px 28px rgba(20,35,70,.06)
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--text)}
+.app{display:grid;grid-template-columns:250px 1fr;min-height:100vh}
+.side{background:#fff;border-right:1px solid var(--line);padding:24px 18px;position:sticky;top:0;height:100vh}
+.logo{display:flex;gap:12px;align-items:center;font-weight:900;font-size:22px;line-height:1.1;margin-bottom:34px}
+.logoIcon{width:34px;height:34px;border-radius:10px;background:var(--blue);color:#fff;display:grid;place-items:center}
+.ver{font-size:12px;color:var(--muted);font-weight:800;margin-top:3px}
+.nav button{width:100%;border:0;background:transparent;padding:13px 14px;border-radius:14px;text-align:left;font-weight:900;color:#14223a;cursor:pointer;margin:3px 0}
+.nav button.active,.nav button:hover{background:#eaf2ff;color:var(--blue)}
+.market{position:absolute;left:18px;right:18px;bottom:20px;border:1px solid var(--line);border-radius:18px;padding:18px;background:#fff}
+.market b{font-size:22px}.market small{color:var(--muted);font-weight:800}
+.main{padding:22px 28px 38px;overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}
+.search{width:520px;max-width:50vw;border:1px solid var(--line);border-radius:18px;padding:16px 20px;font-size:16px;background:#fff;box-shadow:var(--shadow)}
+.actions{display:flex;gap:12px;align-items:center}
+.btn{border:0;border-radius:14px;padding:13px 18px;background:#fff;border:1px solid var(--line);font-weight:900;cursor:pointer}
+.btn.blue{background:var(--blue);color:#fff;border-color:var(--blue)}
+.btn:disabled{opacity:.55;cursor:not-allowed}
+.kpis{display:grid;grid-template-columns:repeat(7,1fr);gap:14px;margin-bottom:18px}
+.kpi{background:#fff;border:1px solid var(--line);border-radius:18px;padding:18px;min-height:116px;box-shadow:var(--shadow);display:flex;gap:12px;align-items:center}
+.ico{width:38px;height:38px;border-radius:999px;background:#edf4ff;color:var(--blue);display:grid;place-items:center;font-weight:900;flex:0 0 auto}
+.kpi small{display:block;color:var(--muted);font-weight:900}.kpi b{display:block;font-size:24px;line-height:1.05}.kpi span{font-weight:800}
+.red{color:var(--red)!important}.green{color:var(--green)!important}.orange{color:var(--orange)!important}.blue{color:var(--blue)!important}.gray{color:#8793a8!important}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:18px}
+.panel{background:#fff;border:1px solid var(--line);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.panel h2{font-size:20px;margin:0;padding:18px 20px;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}
+.form{padding:16px;display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px}
+.form.watch{grid-template-columns:1fr auto}
+input,select{border:1px solid var(--line);border-radius:13px;padding:13px 14px;background:#fff;font-size:15px;min-width:0}
+.topStocks{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;padding:16px}
+.stockCard{border:1px solid var(--line);border-radius:17px;padding:16px;cursor:pointer;background:#fff;transition:.12s}
+.stockCard:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.rank{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:9px;background:#f6b800;color:#fff;font-weight:900;margin-right:8px}
+.stockTitle{font-weight:900;font-size:17px}.code{color:var(--muted);font-weight:700}
+.price{font-size:28px;font-weight:950;margin:10px 0 4px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:8px 0}
+.tag{border-radius:999px;padding:5px 9px;font-size:12px;font-weight:900;background:#edf4ff;color:var(--blue)}
+.tag.orange{background:#fff3db;color:#d87900}.tag.red{background:#ffecec;color:var(--red)}
+.spark{height:56px;margin:8px 0}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-top:8px}
+.metric small{font-size:11px;color:var(--muted)}.metric b{font-size:16px}.metric .label{font-size:11px;font-weight:900}
+.scorebar{height:5px;background:#e9eef6;border-radius:99px;overflow:hidden;margin-top:8px}.scorebar i{display:block;height:100%;background:var(--blue)}
+.tableWrap{overflow:auto}
+table{width:100%;border-collapse:collapse;font-size:14px;background:#fff}
+th,td{padding:13px 14px;border-bottom:1px solid #edf1f6;text-align:left;vertical-align:middle;white-space:nowrap}
+th{color:var(--muted);font-size:12px;background:#fbfcfe}
+tr.clickable{cursor:pointer}tr.clickable:hover{background:#f6f9ff}
+.badge{display:inline-block;border-radius:999px;padding:4px 8px;font-size:12px;font-weight:900;background:#edf4ff;color:var(--blue)}
+.chartPanel{padding:18px}
+.chartHead{display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:10px}
+.chartTitle{font-size:24px;font-weight:950}.subline{color:var(--muted);font-weight:800;font-size:13px}
+.chartWrap{height:430px;position:relative;border-radius:14px;background:linear-gradient(#fff,#fff);border:1px solid #eef2f7;padding:8px}
+canvas{width:100%;height:100%}
+.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:12px}
+.level{border:1px solid var(--line);border-radius:14px;padding:13px;background:#fbfdff}
+.level small{display:block;color:var(--muted);font-weight:900}.level b{font-size:18px}
+.reason{font-size:13px;color:#374151;margin-top:10px;line-height:1.6}
+.footerNote{position:sticky;bottom:0;border:1px solid #ffc7c7;background:#fff4f4;color:#b00000;font-weight:900;border-radius:14px;padding:12px 16px;margin-top:14px}
+.hidden{display:none!important}
+.detailGrid{display:grid;grid-template-columns:1.45fr .95fr;gap:16px}
+.detailBox{padding:16px}
+.detailMetrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.dmetric{border:1px solid var(--line);border-radius:14px;padding:12px}
+@media(max-width:1200px){.kpis{grid-template-columns:repeat(3,1fr)}.topStocks{grid-template-columns:repeat(2,1fr)}.grid2,.detailGrid{grid-template-columns:1fr}.form{grid-template-columns:1fr 1fr}.app{grid-template-columns:1fr}.side{display:none}.search{max-width:none;width:100%}.top{display:block}.actions{margin-top:12px}.main{padding:14px}.levels{grid-template-columns:1fr 1fr}}
+</style>
+
+<style>
+@media(max-width:760px){
+  body{background:#f7f9fc}
+  .main{padding:10px 10px 80px}
+  .kpis{grid-template-columns:repeat(2,1fr)!important;gap:8px}
+  .kpi{min-height:88px;padding:12px;border-radius:14px}
+  .kpi b{font-size:18px}
+  .ico{width:30px;height:30px}
+  .grid2{grid-template-columns:1fr!important;gap:10px}
+  .topStocks{grid-template-columns:1fr!important;padding:10px}
+  .stockCard{padding:13px;border-radius:14px}
+  .price{font-size:22px}
+  .metrics{grid-template-columns:repeat(4,1fr);gap:5px}
+  .metric b{font-size:13px}
+  th,td{padding:10px 8px;font-size:12px}
+  .chartWrap{height:360px}
+  .levels{grid-template-columns:repeat(2,1fr)!important;gap:8px}
+  .form,.form.watch{grid-template-columns:1fr!important;padding:10px}
+  .search{width:100%;font-size:14px;padding:13px}
+  .actions{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+  .actions .subline{grid-column:1/3}
+  .btn{padding:11px 12px}
+  .footerNote{font-size:12px}
+  .detailMetrics{grid-template-columns:repeat(2,1fr)!important}
+}
+.mobileNav{display:none}
+@media(max-width:760px){
+ .mobileNav{position:fixed;left:0;right:0;bottom:0;height:64px;background:#fff;border-top:1px solid #dfe7f1;display:grid;grid-template-columns:repeat(5,1fr);z-index:999}
+ .mobileNav button{border:0;background:#fff;font-size:11px;font-weight:900;color:#334155}
+ .mobileNav button.active{color:#1268ff}
+}
+</style>
+
+
+<style>
+.authScreen{position:fixed;inset:0;background:linear-gradient(135deg,#f4f7fb,#eaf2ff);z-index:5000;display:grid;place-items:center;padding:20px}
+.authCard{width:min(430px,100%);background:#fff;border:1px solid #dfe7f1;border-radius:24px;box-shadow:0 20px 60px rgba(20,35,70,.15);padding:28px}
+.authCard h1{margin:0 0 8px;font-size:28px}
+.authCard p{color:#66768f;font-weight:800}
+.authTabs{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:18px 0}
+.authTabs button{border:1px solid #dfe7f1;background:#fff;border-radius:14px;padding:12px;font-weight:900}
+.authTabs button.active{background:#1268ff;color:#fff;border-color:#1268ff}
+.authCard input{width:100%;margin:7px 0}
+.authMsg{color:#e60012;font-weight:900;margin-top:10px}
+.userPill{border:1px solid #dfe7f1;border-radius:999px;padding:10px 14px;background:#fff;font-weight:900}
+</style>
+
+
+<style>
+.btn.blue{background:#1268ff!important;color:#fff!important;border-color:#1268ff!important;min-width:116px}
+.btn.blue:hover{filter:brightness(.96)}
+.quickAdd{display:grid;grid-template-columns:2fr 1fr 1fr 1fr auto;gap:10px;padding:14px 16px;border-bottom:1px solid #edf1f6;background:#fbfdff}
+#watchQuickAdd{grid-template-columns:1fr auto}
+.panel h2 .btn{font-size:14px;padding:10px 14px}
+@media(max-width:760px){
+  .quickAdd,#watchQuickAdd{grid-template-columns:1fr!important}
+  .panel h2{gap:10px;align-items:flex-start}
+  .panel h2 .btn{width:100%;margin-top:8px}
+}
+</style>
+
+</head>
+<body>
+
+<div class="authScreen" id="authScreen">
+  <div class="authCard">
+    <h1>INVEST MASTER PRO</h1>
+    <p>ログインすると、自分専用の保有銘柄・監視銘柄だけが表示されます。</p>
+    <div class="authTabs">
+      <button id="loginTab" class="active" onclick="authMode='login';renderAuthTabs()">ログイン</button>
+      <button id="registerTab" onclick="authMode='register';renderAuthTabs()">新規登録</button>
+    </div>
+    <input id="authUser" placeholder="ユーザー名">
+    <input id="authPass" placeholder="パスワード" type="password">
+    <button class="btn blue" style="width:100%;margin-top:8px" onclick="submitAuth()">開始</button>
+    <div class="authMsg" id="authMsg"></div>
+    <p style="font-size:12px">ローカル初期ユーザー：admin / invest123（本番では新規登録後、環境変数で無効化推奨）</p>
+  </div>
+</div>
+
+<div class="app">
+<aside class="side">
+  <div class="logo"><div class="logoIcon">▥</div><div>INVEST MASTER<br>PRO<div class="ver">v6 PERFECT</div></div></div>
+  <div class="nav">
+    <button class="active" onclick="showPage('dashboard',this)">⌂ ダッシュボード</button>
+    <button onclick="showPage('holdings',this)">▣ 保有銘柄</button>
+    <button onclick="showPage('ai',this)">⚙ AI候補銘柄</button>
+    <button onclick="showPage('watch',this)">◉ 監視銘柄</button>
+    <button onclick="showPage('screener',this)">▽ スクリーナー</button>
+    <button onclick="showPage('chart',this)">⌁ チャート</button>
+    <button onclick="showPage('report',this)">▤ AIレポート</button>
+    <button onclick="showPage('settings',this)">⚙ 設定</button>
+  </div>
+  <div class="market">
+    <small>更新 <span id="sideTime">--:--</span></small><hr style="border:0;border-top:1px solid #edf1f6;margin:12px 0">
+    <small>日経平均</small><br><b>38,385.37</b><br><span class="red">+386.62 (+1.02%)</span>
+    <hr style="border:0;border-top:1px solid #edf1f6;margin:12px 0">
+    <small>TOPIX</small><br><b>2,728.69</b><br><span class="red">+18.56 (+0.69%)</span>
+  </div>
+</aside>
+
+<main class="main">
+  <div class="top">
+    <input class="search" id="globalSearch" placeholder="🔎 銘柄名・コード・テーマを検索" oninput="filterTables()">
+    <div class="actions"><span class="userPill" id="userPill">未ログイン</span><button class="btn" onclick="logout()">ログアウト</button>
+      <span class="subline">最終更新 <b id="lastUpdate">--:--</b></span>
+      <button class="btn" onclick="refreshData(true)" id="cacheBtn">キャッシュ更新</button>
+      <button class="btn blue" onclick="refreshData(true)" id="refreshBtn">↻ データ更新</button>
+    </div>
+  </div>
+
+  <section class="kpis">
+    <div class="kpi"><div class="ico">◷</div><div><small>含み損益</small><b id="kProfit">—</b><span id="kProfitPct">—</span><small>現在値×株数−取得額</small></div></div>
+    <div class="kpi"><div class="ico">▣</div><div><small>評価額</small><b id="kTotal">—</b><small>保有株の時価合計</small></div></div>
+    <div class="kpi"><div class="ico">▥</div><div><small>保有銘柄数</small><b id="kCount">—</b></div></div>
+    <div class="kpi"><div class="ico">↗</div><div><small>本日の損益</small><b id="kToday">—</b><span id="kTodayPct">—</span><small>前日終値換算との差</small></div></div>
+    <div class="kpi"><div class="ico">▤</div><div><small>信用余力</small><b>3,245,120円</b><small>手入力予定</small></div></div>
+    <div class="kpi"><div class="ico">%</div><div><small>前日比(保有)</small><b id="kDayPct">—</b></div></div>
+    <div class="kpi"><div class="ico">⌕</div><div><small>銘柄検索</small><b style="font-size:15px">コード・テーマ検索</b></div></div>
+  </section>
+
+  <section class="grid2">
+    <div class="panel">
+      <h2>保有銘柄を追加・更新</h2>
+      <div class="form">
+        <input id="holdQuery" placeholder="例：3350 / メタプラネット">
+        <input id="holdShares" placeholder="株数">
+        <input id="holdAvg" placeholder="平均取得単価">
+        <input id="holdManual" placeholder="現在値補正(任意)">
+        <button class="btn blue" onclick="addHolding()">追加/更新</button>
+      </div>
+    </div>
+    <div class="panel">
+      <h2>監視銘柄を追加</h2>
+      <div class="form watch">
+        <input id="watchQuery" placeholder="例：1909 / 日本ドライケミカル">
+        <button class="btn blue" onclick="addWatch()">監視に追加</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="dashboardPage">
+    <div class="panel">
+      <h2>AI注目銘柄トップ <button class="btn" onclick="loadCandidates(true)">全市場スキャン</button></h2>
+      <div class="topStocks" id="topStocks"></div>
+    </div>
+    <div class="grid2" style="margin-top:16px">
+      <div class="panel"><h2>保有銘柄 <button class="btn" onclick="showPageByName('holdings')">すべて見る</button></h2><div class="tableWrap" id="holdMini"></div></div>
+      <div class="panel"><h2>監視銘柄 <button class="btn" onclick="showPageByName('watch')">すべて見る</button></h2><div class="tableWrap" id="watchMini"></div></div>
+    </div>
+  </section>
+
+  
+  <section id="holdingsPage" class="hidden">
+    <div class="panel">
+      <h2>保有銘柄 全一覧 <button class="btn blue" onclick="openAddHolding()">＋ 保有銘柄追加</button></h2>
+      <div class="quickAdd" id="holdQuickAdd">
+        <input id="holdQuery2" placeholder="コード / 銘柄名 例：3350">
+        <input id="holdShares2" placeholder="株数">
+        <input id="holdAvg2" placeholder="平均取得単価">
+        <input id="holdManual2" placeholder="現在値補正(任意)">
+        <button class="btn blue" onclick="addHoldingFromPage()">保存</button>
+      </div>
+      <div class="tableWrap" id="holdTable"></div>
+    </div>
+  </section>
+
+
+  <section id="aiPage" class="hidden">
+    <div class="panel"><h2>AI候補銘柄 <span><select id="aiMode" onchange="loadCandidates(true)"><option value="total">総合</option><option value="value">割安重視</option><option value="dividend">高配当</option><option value="growth">成長テーマ</option></select> <button class="btn" onclick="loadCandidates(true)">再スキャン</button></span></h2><div class="tableWrap" id="aiTable"></div></div>
+  </section>
+
+  
+  <section id="watchPage" class="hidden">
+    <div class="panel">
+      <h2>監視銘柄 全一覧 <button class="btn blue" onclick="openAddWatch()">＋ 監視銘柄追加</button></h2>
+      <div class="quickAdd" id="watchQuickAdd">
+        <input id="watchQuery2" placeholder="コード / 銘柄名 例：1909">
+        <button class="btn blue" onclick="addWatchFromPage()">保存</button>
+      </div>
+      <div class="tableWrap" id="watchTable"></div>
+    </div>
+  </section>
+
+
+  <section id="chartPage" class="hidden">
+    <div class="panel chartPanel">
+      <div class="chartHead">
+        <div><div class="chartTitle" id="chartTitle">チャート</div><div class="subline" id="chartInfo">SMA25 / SMA75 / ボリンジャー / RSI14 / MACD / 出来高</div></div>
+        <div><button class="btn" onclick="changeRange('3mo')">3ヶ月</button><button class="btn" onclick="changeRange('6mo')">6ヶ月</button><button class="btn" onclick="changeRange('1y')">1年</button></div>
+      </div>
+      <div class="chartWrap"><canvas id="chartCanvas"></canvas></div>
+      <div class="levels" id="chartLevels"></div>
+      <div class="reason" id="chartReason"></div>
+    </div>
+  </section>
+
+  <section id="detailPage" class="hidden">
+    <div class="detailGrid">
+      <div class="panel chartPanel">
+        <div class="chartHead"><div><div class="chartTitle" id="detailTitle">詳細</div><div class="subline" id="detailSub">—</div></div><button class="btn blue" onclick="showPageByName('chart')">大きいチャート</button></div>
+        <div class="chartWrap"><canvas id="detailCanvas"></canvas></div>
+        <div class="levels" id="detailLevels"></div>
+      </div>
+      <div class="panel detailBox">
+        <h2 style="padding:0 0 12px;border:0">詳しい情報</h2>
+        <div class="detailMetrics" id="detailMetrics"></div>
+        <div class="reason" id="detailReason"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="screenerPage" class="hidden"><div class="panel"><h2>スクリーナー</h2><div class="detailBox">次フェーズでJPX全銘柄CSV更新・条件保存・ランキング保存に拡張。</div></div></section>
+  <section id="reportPage" class="hidden"><div class="panel"><h2>AIレポート</h2><div class="detailBox" id="reportBox">AI候補から理由を文章化して表示予定。</div></div></section>
+  <section id="settingsPage" class="hidden"><div class="panel"><h2>設定</h2><div class="detailBox">価格はYahooChartAPI取得成功または手入力のみ表示。取得失敗時は損益計算しません。</div></div></section>
+
+  <div class="footerNote">⚡ v6：価格安全版 / AI候補 / 指標色分け / テクニカル6種 / 行クリック詳細 / 売買戦略</div>
+</main>
+</div>
+
+<script>
+let holdings=[], watchlist=[], candidates=[], dashboard={}, selectedCode="3350", chartRange="3mo", currentChart=null, currentPage="dashboard";
+const fmtYen=v=>v==null||isNaN(v)?"—":Math.round(v).toLocaleString()+"円";
+const fmtPct=v=>v==null||isNaN(v)?"—":(v>=0?"+":"")+Number(v).toFixed(2)+"%";
+const cls=v=>v==null?"gray":v>=0?"green":"red";
+const metricCls=e=> e?.color || "gray";
+const metricLabel=e=> e?.label || "不明";
+async function api(url,opt){const r=await fetch(url,opt); if(!r.ok)throw new Error(url+" "+r.status); return await r.json();}
+function showPage(name,btn){
+  document.querySelectorAll("main > section").forEach(s=>s.classList.add("hidden"));
+  document.getElementById(name+"Page").classList.remove("hidden");
+  document.querySelectorAll(".nav button").forEach(b=>b.classList.remove("active"));
+  if(btn)btn.classList.add("active");
+  currentPage=name;
+}
+function showPageByName(name){showPage(name,[...document.querySelectorAll(".nav button")].find(b=>b.textContent.includes(name==="holdings"?"保有":name==="watch"?"監視":name==="chart"?"チャート":"ダッシュ")))}
+async function init(force=false){
+  try{
+    dashboard=await api("/api/dashboard"+(force?"?force=1":""));
+    holdings=await api("/api/holdings"+(force?"?force=1":""));
+    watchlist=await api("/api/watchlist"+(force?"?force=1":""));
+    candidates=await api("/api/candidates?limit=20&mode="+(document.getElementById("aiMode")?.value||"total")+(force?"&force=1":""));
+    renderAll();
+    if(currentPage==="chart"||currentPage==="detail") loadChart(selectedCode);
+  }catch(e){alert("読込エラー: "+e.message)}
+}
+function renderAll(){renderKpi();renderTop();renderTables();lastUpdate.textContent=dashboard.updated_at||new Date().toLocaleTimeString();sideTime.textContent=lastUpdate.textContent}
+function renderKpi(){
+  kProfit.textContent=fmtYen(dashboard.profit); kProfit.className=cls(dashboard.profit);
+  kProfitPct.textContent=fmtPct(dashboard.profit_pct); kProfitPct.className=cls(dashboard.profit_pct);
+  kTotal.textContent=fmtYen(dashboard.total_value);
+  kCount.textContent=(dashboard.holdings_count??"—")+"銘柄";
+  kToday.textContent=fmtYen(dashboard.today_profit); kToday.className=cls(dashboard.today_profit);
+  kTodayPct.textContent=fmtPct(dashboard.today_pct); kTodayPct.className=cls(dashboard.today_pct);
+  kDayPct.textContent=fmtPct(dashboard.today_pct); kDayPct.className=cls(dashboard.today_pct);
+}
+function miniSvg(data){
+  if(!data||!data.length)return "";
+  let vals=data.slice(-30).map(x=>x.close).filter(x=>x!=null);
+  if(vals.length<2)return "";
+  let mn=Math.min(...vals), mx=Math.max(...vals), w=190,h=54;
+  let pts=vals.map((v,i)=>`${i*(w/(vals.length-1))},${h-(v-mn)/(mx-mn||1)*h}`).join(" ");
+  return `<svg class="spark" viewBox="0 0 ${w} ${h}"><polyline points="${pts}" fill="none" stroke="#13a85a" stroke-width="3"/></svg>`
+}
+function card(s,i){
+  let ev=s.evals||{};
+  return `<div class="stockCard" onclick="openDetail('${s.code}')">
+    <div><span class="rank">${i+1}</span><span class="stockTitle">${s.name} <span class="code">${s.code}</span></span></div>
+    <div class="price">${s.price==null?"取得失敗":fmtYen(s.price)} <span class="${cls(s.change_pct)}" style="font-size:15px">${fmtPct(s.change_pct)}</span></div>
+    <div class="tags"><span class="tag">${s.category||"通常"}</span><span class="tag orange">AI ${s.ai_score}</span><span class="tag red">${s.strategy?.status||"判定"}</span></div>
+    <div id="spark_${s.code}"></div>
+    <div class="metrics">
+      ${m("PER",s.per,ev.per)}${m("PBR",s.pbr,ev.pbr)}${m("ROE",s.roe==null?"—":s.roe+"%",ev.roe)}${m("配当",s.dividend_yield==null?"—":s.dividend_yield+"%",ev.dy)}
+    </div>
+    <div class="scorebar"><i style="width:${s.ai_score||0}%"></i></div>
+  </div>`
+}
+function m(label,v,e){return `<div class="metric"><small>${label}</small><br><b class="${metricCls(e)}">${v??"—"}</b><br><span class="label ${metricCls(e)}">${metricLabel(e)}</span></div>`}
+function renderTop(){
+  topStocks.innerHTML=candidates.slice(0,4).map(card).join("");
+  // sparks are optional; avoid extra calls for speed
+}
+function renderTables(){
+  holdMini.innerHTML=table(holdings.slice(0,5),"hold",false);
+  holdTable.innerHTML=table(holdings,"hold",true);
+  watchMini.innerHTML=table(watchlist.slice(0,5),"watch",false);
+  watchTable.innerHTML=table(watchlist,"watch",true);
+  aiTable.innerHTML=table(candidates,"ai",true);
+}
+function table(arr,type,full){
+  return `<table><thead><tr><th>銘柄</th><th>現在値</th><th>前日比</th>${type==="hold"?"<th>保有数</th><th>平均取得</th><th>評価損益</th>":""}<th>買い</th><th>利確</th><th>損切</th><th>PER</th><th>PBR</th><th>ROE</th><th>配当</th><th>価格元</th><th></th></tr></thead><tbody>`+
+  arr.map(s=>`<tr class="clickable" data-key="${(s.code+' '+s.name+' '+(s.theme||'')).toLowerCase()}" onclick="openDetail('${s.code}')">
+    <td><b>${s.code}</b><br>${s.name}<br><span class="badge">${s.strategy?.status||"—"}</span></td>
+    <td>${s.price==null?"取得失敗":fmtYen(s.price)}<br><span class="subline">${s.updated_at||""}</span></td>
+    <td class="${cls(s.change_pct)}">${fmtPct(s.change_pct)}</td>
+    ${type==="hold"?`<td>${s.shares??"—"}株</td><td>${fmtYen(s.avg_price)}</td><td class="${cls(s.profit)}">${fmtYen(s.profit)}<br>${fmtPct(s.profit_pct)}</td>`:""}
+    <td><b>${s.strategy?.buy_zone||"—"}</b><br><span class="subline">支持 ${s.strategy?.support||"—"}</span></td>
+    <td class="green">${s.strategy?.take_profit_1||"—"}<br>${s.strategy?.take_profit_2||"—"}</td>
+    <td class="red">${s.strategy?.loss_cut||"—"}</td>
+    <td class="${metricCls(s.evals?.per)}">${s.per??"—"}<br><span class="subline ${metricCls(s.evals?.per)}">${metricLabel(s.evals?.per)}</span></td>
+    <td class="${metricCls(s.evals?.pbr)}">${s.pbr??"—"}<br><span class="subline ${metricCls(s.evals?.pbr)}">${metricLabel(s.evals?.pbr)}</span></td>
+    <td class="${metricCls(s.evals?.roe)}">${s.roe==null?"—":s.roe+"%"}<br><span class="subline ${metricCls(s.evals?.roe)}">${metricLabel(s.evals?.roe)}</span></td>
+    <td class="${metricCls(s.evals?.dy)}">${s.dividend_yield==null?"—":s.dividend_yield+"%"}<br><span class="subline ${metricCls(s.evals?.dy)}">${metricLabel(s.evals?.dy)}</span></td>
+    <td>${s.price_source||"—"}</td>
+    <td><button class="btn" onclick="event.stopPropagation();${type==="hold"?`delHolding('${s.code}')`:type==="watch"?`delWatch('${s.code}')`:`addWatchFrom('${s.code}')`}">${type==="ai"?"監視":"削除"}</button></td>
+  </tr>`).join("")+"</tbody></table>";
+}
+async function loadCandidates(force=false){candidates=await api("/api/candidates?limit=30&mode="+aiMode.value+(force?"&force=1":""));renderTop();renderTables();}
+async function refreshData(force=false){
+  refreshBtn.disabled=true;refreshBtn.textContent="更新中...";
+  try{await api("/api/refresh",{method:"POST"});await init(true)}catch(e){alert("更新失敗: "+e.message)}
+  refreshBtn.disabled=false;refreshBtn.textContent="↻ データ更新";
+}
+async function addHolding(){
+  const body={query:holdQuery.value,shares:holdShares.value,avg_price:holdAvg.value,manual_price:holdManual.value};
+  const j=await api("/api/holding/add",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(body)});
+  if(!j.ok)alert(j.error||"追加失敗"); else {holdQuery.value=holdShares.value=holdAvg.value=holdManual.value=""; await init(true)}
+}
+async function delHolding(code){if(!confirm(code+"を削除？"))return;await api("/api/holding/delete",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code})});await init(true)}
+async function addWatch(){const j=await api("/api/watchlist/add",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:watchQuery.value})});if(!j.ok)alert(j.error||"追加失敗");else{watchQuery.value="";await init(true)}}
+async function addWatchFrom(code){await api("/api/watchlist/add",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({query:code})});await init(false)}
+async function delWatch(code){if(!confirm(code+"を削除？"))return;await api("/api/watchlist/delete",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({code})});await init(true)}
+function openDetail(code){selectedCode=code;showPageByName("detail");loadDetail(code)}
+async function loadDetail(code){
+  const d=await api("/api/detail/"+code);
+  detailTitle.textContent=`${d.name} ${d.code}`;
+  detailSub.textContent=`現在値 ${d.price==null?"取得失敗":fmtYen(d.price)} / AI ${d.ai_score} / ${d.strategy?.status||"—"}`;
+  detailMetrics.innerHTML=[
+    ["PER",d.per,d.evals?.per],["PBR",d.pbr,d.evals?.pbr],["ROE",d.roe==null?"—":d.roe+"%",d.evals?.roe],
+    ["配当",d.dividend_yield==null?"—":d.dividend_yield+"%",d.evals?.dy],["RSI",d.strategy?.rsi14?.toFixed?d.strategy.rsi14.toFixed(1):"—",d.evals?.rsi],["出来高",d.strategy?.volume_ratio?.toFixed?d.strategy.volume_ratio.toFixed(1)+"倍":"—",d.evals?.vol],
+  ].map(x=>`<div class="dmetric"><small>${x[0]}</small><br><b class="${metricCls(x[2])}">${x[1]??"—"}</b><br><span class="${metricCls(x[2])}">${metricLabel(x[2])}</span></div>`).join("");
+  detailReason.innerHTML=`<b>AI判断：</b>${d.ai_reason}<br><b>売買戦略：</b>${d.strategy?.reason||"—"}`;
+  await loadChart(code, true);
+}
+async function changeRange(r){chartRange=r;await loadChart(selectedCode)}
+async function loadChart(code, detail=false){
+  selectedCode=code;
+  const ch=await api("/api/chart/"+code+"?range="+chartRange);
+  currentChart=ch;
+  if(ch.ok){
+    chartTitle.textContent=`${ch.name} ${ch.code}`;
+    chartInfo.textContent=`チャート元：${ch.source} / ${ch.count}本 / SMA25・SMA75・ボリンジャー・RSI14・MACD・出来高`;
+    renderLevels(ch.strategy, chartLevels); chartReason.textContent=ch.strategy?.reason||"";
+    drawChart(document.getElementById("chartCanvas"), ch);
+    drawChart(document.getElementById("detailCanvas"), ch);
+    renderLevels(ch.strategy, detailLevels);
+  }else{
+    chartTitle.textContent=`${ch.name||code} ${code}`;
+    chartInfo.textContent=`チャート取得失敗：${ch.error}`;
+    chartLevels.innerHTML=""; chartReason.textContent="";
+  }
+}
+function renderLevels(s,el){
+  el.innerHTML=`<div class="level"><small>買いゾーン</small><b>${s?.buy_zone||"—"}</b></div>
+  <div class="level"><small>利確①/②</small><b class="green">${s?.take_profit_1||"—"} / ${s?.take_profit_2||"—"}</b></div>
+  <div class="level"><small>損切</small><b class="red">${s?.loss_cut||"—"}</b></div>
+  <div class="level"><small>判定</small><b>${s?.status||"—"}</b></div>`;
+}
+function drawChart(canvas,ch){
+  if(!canvas||!ch?.data?.length)return;
+  const ctx=canvas.getContext("2d"), rect=canvas.getBoundingClientRect(), dpr=window.devicePixelRatio||1;
+  canvas.width=rect.width*dpr;canvas.height=rect.height*dpr;ctx.setTransform(dpr,0,0,dpr,0,0);
+  const W=rect.width,H=rect.height, pad={l:56,r:72,t:22,b:68}, volH=58, rsiH=54;
+  ctx.clearRect(0,0,W,H);
+  const data=ch.data.slice(-90);
+  const vals=[]; data.forEach(x=>["high","low","sma25","sma75","bb_upper","bb_lower"].forEach(k=>{if(x[k]!=null)vals.push(x[k])}));
+  let min=Math.min(...vals), max=Math.max(...vals); const span=max-min||1; min-=span*.08; max+=span*.08;
+  const plotH=H-pad.t-pad.b-volH-rsiH-10, plotW=W-pad.l-pad.r;
+  const xAt=i=>pad.l+i*(plotW/Math.max(1,data.length-1));
+  const yAt=v=>pad.t+(max-v)/(max-min)*plotH;
+  // grid & price axis
+  ctx.strokeStyle="#e9eef5";ctx.lineWidth=1;ctx.fillStyle="#718098";ctx.font="12px sans-serif";
+  for(let i=0;i<5;i++){let y=pad.t+i*plotH/4;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(W-pad.r,y);ctx.stroke();let val=max-(max-min)*i/4;ctx.fillText(Math.round(val).toLocaleString(),W-pad.r+10,y+4)}
+  // lines
+  function line(k,color,width=2,dash=[]){ctx.strokeStyle=color;ctx.lineWidth=width;ctx.setLineDash(dash);ctx.beginPath();let started=false;data.forEach((x,i)=>{if(x[k]==null)return;let xx=xAt(i),yy=yAt(x[k]);if(!started){ctx.moveTo(xx,yy);started=true}else ctx.lineTo(xx,yy)});ctx.stroke();ctx.setLineDash([])}
+  line("bb_upper","#9db8e8",1,[5,4]); line("bb_lower","#9db8e8",1,[5,4]); line("sma25","#ff9500",2); line("sma75","#7b61ff",2);
+  // candles
+  const cw=Math.max(3,plotW/data.length*.55);
+  data.forEach((x,i)=>{let xx=xAt(i), o=yAt(x.open), c=yAt(x.close), h=yAt(x.high), l=yAt(x.low);let up=x.close>=x.open;ctx.strokeStyle=ctx.fillStyle=up?"#009a4e":"#e60012";ctx.beginPath();ctx.moveTo(xx,h);ctx.lineTo(xx,l);ctx.stroke();ctx.fillRect(xx-cw/2,Math.min(o,c),cw,Math.max(2,Math.abs(c-o)))});
+  // current line
+  const last=data[data.length-1], cy=yAt(last.close);ctx.strokeStyle="#111827";ctx.setLineDash([5,5]);ctx.beginPath();ctx.moveTo(pad.l,cy);ctx.lineTo(W-pad.r,cy);ctx.stroke();ctx.setLineDash([]);ctx.fillStyle="#111827";ctx.font="bold 13px sans-serif";ctx.fillText("現在 "+Math.round(last.close).toLocaleString(),W-pad.r-2,cy-6);
+  // volume
+  const vy=pad.t+plotH+16, vmax=Math.max(...data.map(x=>x.volume||0),1);ctx.fillStyle="#d9e8ff";data.forEach((x,i)=>{let bar=(x.volume||0)/vmax*volH;ctx.fillRect(xAt(i)-cw/2,vy+volH-bar,cw,bar)});
+  // RSI
+  const ry=vy+volH+24;ctx.strokeStyle="#e9eef5";ctx.beginPath();ctx.moveTo(pad.l,ry);ctx.lineTo(W-pad.r,ry);ctx.moveTo(pad.l,ry+rsiH);ctx.lineTo(W-pad.r,ry+rsiH);ctx.stroke();
+  const rsiY=v=>ry+(100-v)/100*rsiH; ctx.strokeStyle="#0b65ff";ctx.lineWidth=1.7;ctx.beginPath();let st=false;data.forEach((x,i)=>{if(x.rsi14==null)return;let xx=xAt(i),yy=rsiY(x.rsi14);if(!st){ctx.moveTo(xx,yy);st=true}else ctx.lineTo(xx,yy)});ctx.stroke();ctx.fillStyle="#718098";ctx.fillText("RSI",pad.l,ry-5);
+  // MACD small line on RSI area bottom overlay
+  ctx.strokeStyle="#13a85a";ctx.lineWidth=1;ctx.beginPath();st=false;let macds=data.map(x=>x.macd).filter(x=>x!=null);if(macds.length){let mn=Math.min(...macds),mx=Math.max(...macds),sp=mx-mn||1;data.forEach((x,i)=>{if(x.macd==null)return;let xx=xAt(i),yy=ry+rsiH-(x.macd-mn)/sp*rsiH;if(!st){ctx.moveTo(xx,yy);st=true}else ctx.lineTo(xx,yy)});ctx.stroke()}
+  // dates
+  ctx.fillStyle="#718098";ctx.font="12px sans-serif";[0,Math.floor(data.length/2),data.length-1].forEach(i=>ctx.fillText(data[i].time.slice(5),xAt(i)-18,H-18));
+}
+function filterTables(){
+  const q=globalSearch.value.toLowerCase();
+  document.querySelectorAll("tr[data-key]").forEach(tr=>{tr.style.display=tr.dataset.key.includes(q)?"":"none"})
+}
+setInterval(()=>init(false), 30*60*1000);
+checkLogin().then(()=>loadChart(selectedCode));
+</script>
+<script>
+if('serviceWorker' in navigator){
+  window.addEventListener('load',()=>navigator.serviceWorker.register('/sw.js').catch(()=>{}));
+}
+</script>
+<div class="mobileNav">
+<button onclick="showPageByName('dashboard')">ホーム</button>
+<button onclick="showPageByName('holdings')">保有</button>
+<button onclick="showPageByName('ai')">AI</button>
+<button onclick="showPageByName('chart')">チャート</button>
+<button onclick="showPageByName('watch')">監視</button>
+</div>
+
+<script>
+let authMode='login';
+function renderAuthTabs(){
+  loginTab.classList.toggle('active',authMode==='login');
+  registerTab.classList.toggle('active',authMode==='register');
+  authMsg.textContent='';
+}
+async function checkLogin(){
+  try{
+    const me=await api('/api/me');
+    if(me.logged_in){
+      authScreen.style.display='none';
+      userPill.textContent=me.user.username;
+      await init(false);
+    }else{
+      authScreen.style.display='grid';
+    }
+  }catch(e){authScreen.style.display='grid'}
+}
+async function submitAuth(){
+  authMsg.textContent='';
+  try{
+    const res=await api(authMode==='login'?'/api/login':'/api/register',{
+      method:'POST',
+      headers:{'Content-Type':'application/json'},
+      body:JSON.stringify({username:authUser.value,password:authPass.value})
+    });
+    if(!res.ok){authMsg.textContent=res.error||'失敗';return}
+    authScreen.style.display='none';
+    userPill.textContent=res.user?.username||res.username||authUser.value;
+    await init(true);
+  }catch(e){
+    try{const j=JSON.parse(e.message)}catch(_){}
+    authMsg.textContent='ログイン/登録に失敗';
+  }
+}
+async function logout(){
+  await api('/api/logout',{method:'POST'});
+  location.reload();
+}
+</script>
+
+
+<script>
+function openAddHolding(){
+  const q=document.getElementById('holdQuery2');
+  if(q){q.focus(); q.scrollIntoView({behavior:'smooth',block:'center'});}
+}
+function openAddWatch(){
+  const q=document.getElementById('watchQuery2');
+  if(q){q.focus(); q.scrollIntoView({behavior:'smooth',block:'center'});}
+}
+async function addHoldingFromPage(){
+  const body={
+    query:document.getElementById('holdQuery2')?.value||'',
+    shares:document.getElementById('holdShares2')?.value||'',
+    avg_price:document.getElementById('holdAvg2')?.value||'',
+    manual_price:document.getElementById('holdManual2')?.value||''
+  };
+  const j=await api('/api/holding/add',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!j.ok){alert(j.error||'追加失敗');return}
+  ['holdQuery2','holdShares2','holdAvg2','holdManual2'].forEach(id=>{const el=document.getElementById(id);if(el)el.value='';});
+  await init(true);
+}
+async function addWatchFromPage(){
+  const body={query:document.getElementById('watchQuery2')?.value||''};
+  const j=await api('/api/watchlist/add',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});
+  if(!j.ok){alert(j.error||'追加失敗');return}
+  const el=document.getElementById('watchQuery2');if(el)el.value='';
+  await init(true);
+}
+</script>
+
+</body>
+</html>

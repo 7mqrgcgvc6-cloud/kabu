@@ -1,0 +1,11 @@
+{
+  "/api/selftest": 200,
+  "/api/dashboard": 200,
+  "/api/holdings": 200,
+  "/api/watchlist": 200,
+  "/api/candidates?limit=5": 200,
+  "/api/chart/3350": 200,
+  "/api/strategy/3350": 200,
+  "/api/detail/3350": 200,
+  "/api/debug/price/3350": 200
+}

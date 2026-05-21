@@ -1,0 +1,4386 @@
+{
+  "chart:3350:5d:1d": {
+    "ts": 1779347174.6036992,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "price:3350": {
+    "ts": 1779347174.607405,
+    "value": {
+      "code": "3350",
+      "ok": true,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "source": "YahooChartAPI",
+      "updated_at": "07:06:14",
+      "error": null
+    }
+  },
+  "chart:3350:3mo:1d": {
+    "ts": 1779347056.460727,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/3350.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:4425:5d:1d": {
+    "ts": 1779347056.4668403,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/4425.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:4425": {
+    "ts": 1779347174.473009,
+    "value": {
+      "code": "4425",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/4425.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:4425:3mo:1d": {
+    "ts": 1779347061.472527,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/4425.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:6740:5d:1d": {
+    "ts": 1779347061.4792569,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6740.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:6740": {
+    "ts": 1779347174.4769113,
+    "value": {
+      "code": "6740",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6740.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:6740:3mo:1d": {
+    "ts": 1779347066.4860578,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6740.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:1909:5d:1d": {
+    "ts": 1779347066.4978948,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/1909.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:1909": {
+    "ts": 1779347174.4977539,
+    "value": {
+      "code": "1909",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/1909.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:1909:3mo:1d": {
+    "ts": 1779347071.5049543,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/1909.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:7242:5d:1d": {
+    "ts": 1779347071.5115573,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7242.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:7242": {
+    "ts": 1779347174.5018518,
+    "value": {
+      "code": "7242",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7242.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:7242:3mo:1d": {
+    "ts": 1779347076.5173824,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7242.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:5016:5d:1d": {
+    "ts": 1779347076.523912,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5016.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:5016": {
+    "ts": 1779347174.5052435,
+    "value": {
+      "code": "5016",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5016.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:5016:3mo:1d": {
+    "ts": 1779347081.5321944,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5016.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:9101:5d:1d": {
+    "ts": 1779347081.5403526,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/9101.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:9101": {
+    "ts": 1779347174.5181792,
+    "value": {
+      "code": "9101",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/9101.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:9101:3mo:1d": {
+    "ts": 1779347086.5491877,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/9101.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:7267:5d:1d": {
+    "ts": 1779347086.555895,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7267.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:7267": {
+    "ts": 1779347174.5223086,
+    "value": {
+      "code": "7267",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7267.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:7267:3mo:1d": {
+    "ts": 1779347091.562889,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7267.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:5401:5d:1d": {
+    "ts": 1779347091.5695274,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5401.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:5401": {
+    "ts": 1779347174.5254316,
+    "value": {
+      "code": "5401",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5401.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:5401:3mo:1d": {
+    "ts": 1779347096.5768695,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/5401.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:7011:5d:1d": {
+    "ts": 1779347096.5841484,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7011.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:7011": {
+    "ts": 1779347174.5289462,
+    "value": {
+      "code": "7011",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7011.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:7011:3mo:1d": {
+    "ts": 1779347101.5910914,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7011.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:7013:5d:1d": {
+    "ts": 1779347101.599552,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7013.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:7013": {
+    "ts": 1779347174.5333138,
+    "value": {
+      "code": "7013",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7013.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:7013:3mo:1d": {
+    "ts": 1779347106.6070487,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/7013.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:6920:5d:1d": {
+    "ts": 1779347106.6331048,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6920.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:6920": {
+    "ts": 1779347174.5380251,
+    "value": {
+      "code": "6920",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6920.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:6920:3mo:1d": {
+    "ts": 1779347111.6430423,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/6920.T?range=3mo&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "chart:8035:5d:1d": {
+    "ts": 1779347111.6500556,
+    "value": {
+      "ok": false,
+      "source": "YahooChartAPI",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/8035.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))",
+      "data": []
+    }
+  },
+  "price:8035": {
+    "ts": 1779347174.5422206,
+    "value": {
+      "code": "8035",
+      "ok": false,
+      "price": null,
+      "previous_close": null,
+      "change_pct": null,
+      "source": "取得失敗",
+      "updated_at": "07:06:14",
+      "error": "HTTPSConnectionPool(host='query1.finance.yahoo.com', port=443): Max retries exceeded with url: /v8/finance/chart/8035.T?range=5d&interval=1d&includePrePost=false&events=div%2Csplits (Caused by NameResolutionError(\"HTTPSConnection(host='query1.finance.yahoo.com', port=443): Failed to resolve 'query1.finance.yahoo.com' ([Errno -3] Temporary failure in name resolution)\"))"
+    }
+  },
+  "chart:8035:3mo:1d": {
+    "ts": 1779347174.5444975,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "chart:8306:5d:1d": {
+    "ts": 1779347174.5513186,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "price:8306": {
+    "ts": 1779347174.5536952,
+    "value": {
+      "code": "8306",
+      "ok": true,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "source": "YahooChartAPI",
+      "updated_at": "07:06:14",
+      "error": null
+    }
+  },
+  "chart:8306:3mo:1d": {
+    "ts": 1779347174.5566878,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "chart:9552:5d:1d": {
+    "ts": 1779347174.5643415,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "price:9552": {
+    "ts": 1779347174.5667336,
+    "value": {
+      "code": "9552",
+      "ok": true,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "source": "YahooChartAPI",
+      "updated_at": "07:06:14",
+      "error": null
+    }
+  },
+  "chart:9552:3mo:1d": {
+    "ts": 1779347174.5711043,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "chart:5253:5d:1d": {
+    "ts": 1779347174.5793207,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  },
+  "price:5253": {
+    "ts": 1779347174.5828912,
+    "value": {
+      "code": "5253",
+      "ok": true,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "source": "YahooChartAPI",
+      "updated_at": "07:06:14",
+      "error": null
+    }
+  },
+  "chart:5253:3mo:1d": {
+    "ts": 1779347174.587733,
+    "value": {
+      "ok": true,
+      "source": "YahooChartAPI",
+      "error": null,
+      "price": 360.0,
+      "previous_close": 355.0,
+      "change_pct": 1.4084507042253522,
+      "currency": "JPY",
+      "market_state": "REGULAR",
+      "data": [
+        {
+          "time": "2026-03-22",
+          "open": 300.0,
+          "high": 305.0,
+          "low": 295.0,
+          "close": 300.0,
+          "volume": 100000
+        },
+        {
+          "time": "2026-03-23",
+          "open": 301.0,
+          "high": 306.0,
+          "low": 296.0,
+          "close": 301.0,
+          "volume": 101000
+        },
+        {
+          "time": "2026-03-24",
+          "open": 302.0,
+          "high": 307.0,
+          "low": 297.0,
+          "close": 302.0,
+          "volume": 102000
+        },
+        {
+          "time": "2026-03-25",
+          "open": 303.0,
+          "high": 308.0,
+          "low": 298.0,
+          "close": 303.0,
+          "volume": 103000
+        },
+        {
+          "time": "2026-03-26",
+          "open": 304.0,
+          "high": 309.0,
+          "low": 299.0,
+          "close": 304.0,
+          "volume": 104000
+        },
+        {
+          "time": "2026-03-27",
+          "open": 305.0,
+          "high": 310.0,
+          "low": 300.0,
+          "close": 305.0,
+          "volume": 105000
+        },
+        {
+          "time": "2026-03-28",
+          "open": 306.0,
+          "high": 311.0,
+          "low": 301.0,
+          "close": 306.0,
+          "volume": 106000
+        },
+        {
+          "time": "2026-03-29",
+          "open": 307.0,
+          "high": 312.0,
+          "low": 302.0,
+          "close": 307.0,
+          "volume": 107000
+        },
+        {
+          "time": "2026-03-30",
+          "open": 308.0,
+          "high": 313.0,
+          "low": 303.0,
+          "close": 308.0,
+          "volume": 108000
+        },
+        {
+          "time": "2026-03-31",
+          "open": 309.0,
+          "high": 314.0,
+          "low": 304.0,
+          "close": 309.0,
+          "volume": 109000
+        },
+        {
+          "time": "2026-04-01",
+          "open": 310.0,
+          "high": 315.0,
+          "low": 305.0,
+          "close": 310.0,
+          "volume": 110000
+        },
+        {
+          "time": "2026-04-02",
+          "open": 311.0,
+          "high": 316.0,
+          "low": 306.0,
+          "close": 311.0,
+          "volume": 111000
+        },
+        {
+          "time": "2026-04-03",
+          "open": 312.0,
+          "high": 317.0,
+          "low": 307.0,
+          "close": 312.0,
+          "volume": 112000
+        },
+        {
+          "time": "2026-04-04",
+          "open": 313.0,
+          "high": 318.0,
+          "low": 308.0,
+          "close": 313.0,
+          "volume": 113000
+        },
+        {
+          "time": "2026-04-05",
+          "open": 314.0,
+          "high": 319.0,
+          "low": 309.0,
+          "close": 314.0,
+          "volume": 114000
+        },
+        {
+          "time": "2026-04-06",
+          "open": 315.0,
+          "high": 320.0,
+          "low": 310.0,
+          "close": 315.0,
+          "volume": 115000
+        },
+        {
+          "time": "2026-04-07",
+          "open": 316.0,
+          "high": 321.0,
+          "low": 311.0,
+          "close": 316.0,
+          "volume": 116000
+        },
+        {
+          "time": "2026-04-08",
+          "open": 317.0,
+          "high": 322.0,
+          "low": 312.0,
+          "close": 317.0,
+          "volume": 117000
+        },
+        {
+          "time": "2026-04-09",
+          "open": 318.0,
+          "high": 323.0,
+          "low": 313.0,
+          "close": 318.0,
+          "volume": 118000
+        },
+        {
+          "time": "2026-04-10",
+          "open": 319.0,
+          "high": 324.0,
+          "low": 314.0,
+          "close": 319.0,
+          "volume": 119000
+        },
+        {
+          "time": "2026-04-11",
+          "open": 320.0,
+          "high": 325.0,
+          "low": 315.0,
+          "close": 320.0,
+          "volume": 120000
+        },
+        {
+          "time": "2026-04-12",
+          "open": 321.0,
+          "high": 326.0,
+          "low": 316.0,
+          "close": 321.0,
+          "volume": 121000
+        },
+        {
+          "time": "2026-04-13",
+          "open": 322.0,
+          "high": 327.0,
+          "low": 317.0,
+          "close": 322.0,
+          "volume": 122000
+        },
+        {
+          "time": "2026-04-14",
+          "open": 323.0,
+          "high": 328.0,
+          "low": 318.0,
+          "close": 323.0,
+          "volume": 123000
+        },
+        {
+          "time": "2026-04-15",
+          "open": 324.0,
+          "high": 329.0,
+          "low": 319.0,
+          "close": 324.0,
+          "volume": 124000
+        },
+        {
+          "time": "2026-04-16",
+          "open": 325.0,
+          "high": 330.0,
+          "low": 320.0,
+          "close": 325.0,
+          "volume": 125000
+        },
+        {
+          "time": "2026-04-17",
+          "open": 326.0,
+          "high": 331.0,
+          "low": 321.0,
+          "close": 326.0,
+          "volume": 126000
+        },
+        {
+          "time": "2026-04-18",
+          "open": 327.0,
+          "high": 332.0,
+          "low": 322.0,
+          "close": 327.0,
+          "volume": 127000
+        },
+        {
+          "time": "2026-04-19",
+          "open": 328.0,
+          "high": 333.0,
+          "low": 323.0,
+          "close": 328.0,
+          "volume": 128000
+        },
+        {
+          "time": "2026-04-20",
+          "open": 329.0,
+          "high": 334.0,
+          "low": 324.0,
+          "close": 329.0,
+          "volume": 129000
+        },
+        {
+          "time": "2026-04-21",
+          "open": 330.0,
+          "high": 335.0,
+          "low": 325.0,
+          "close": 330.0,
+          "volume": 130000
+        },
+        {
+          "time": "2026-04-22",
+          "open": 331.0,
+          "high": 336.0,
+          "low": 326.0,
+          "close": 331.0,
+          "volume": 131000
+        },
+        {
+          "time": "2026-04-23",
+          "open": 332.0,
+          "high": 337.0,
+          "low": 327.0,
+          "close": 332.0,
+          "volume": 132000
+        },
+        {
+          "time": "2026-04-24",
+          "open": 333.0,
+          "high": 338.0,
+          "low": 328.0,
+          "close": 333.0,
+          "volume": 133000
+        },
+        {
+          "time": "2026-04-25",
+          "open": 334.0,
+          "high": 339.0,
+          "low": 329.0,
+          "close": 334.0,
+          "volume": 134000
+        },
+        {
+          "time": "2026-04-26",
+          "open": 335.0,
+          "high": 340.0,
+          "low": 330.0,
+          "close": 335.0,
+          "volume": 135000
+        },
+        {
+          "time": "2026-04-27",
+          "open": 336.0,
+          "high": 341.0,
+          "low": 331.0,
+          "close": 336.0,
+          "volume": 136000
+        },
+        {
+          "time": "2026-04-28",
+          "open": 337.0,
+          "high": 342.0,
+          "low": 332.0,
+          "close": 337.0,
+          "volume": 137000
+        },
+        {
+          "time": "2026-04-29",
+          "open": 338.0,
+          "high": 343.0,
+          "low": 333.0,
+          "close": 338.0,
+          "volume": 138000
+        },
+        {
+          "time": "2026-04-30",
+          "open": 339.0,
+          "high": 344.0,
+          "low": 334.0,
+          "close": 339.0,
+          "volume": 139000
+        },
+        {
+          "time": "2026-05-01",
+          "open": 340.0,
+          "high": 345.0,
+          "low": 335.0,
+          "close": 340.0,
+          "volume": 140000
+        },
+        {
+          "time": "2026-05-02",
+          "open": 341.0,
+          "high": 346.0,
+          "low": 336.0,
+          "close": 341.0,
+          "volume": 141000
+        },
+        {
+          "time": "2026-05-03",
+          "open": 342.0,
+          "high": 347.0,
+          "low": 337.0,
+          "close": 342.0,
+          "volume": 142000
+        },
+        {
+          "time": "2026-05-04",
+          "open": 343.0,
+          "high": 348.0,
+          "low": 338.0,
+          "close": 343.0,
+          "volume": 143000
+        },
+        {
+          "time": "2026-05-05",
+          "open": 344.0,
+          "high": 349.0,
+          "low": 339.0,
+          "close": 344.0,
+          "volume": 144000
+        },
+        {
+          "time": "2026-05-06",
+          "open": 345.0,
+          "high": 350.0,
+          "low": 340.0,
+          "close": 345.0,
+          "volume": 145000
+        },
+        {
+          "time": "2026-05-07",
+          "open": 346.0,
+          "high": 351.0,
+          "low": 341.0,
+          "close": 346.0,
+          "volume": 146000
+        },
+        {
+          "time": "2026-05-08",
+          "open": 347.0,
+          "high": 352.0,
+          "low": 342.0,
+          "close": 347.0,
+          "volume": 147000
+        },
+        {
+          "time": "2026-05-09",
+          "open": 348.0,
+          "high": 353.0,
+          "low": 343.0,
+          "close": 348.0,
+          "volume": 148000
+        },
+        {
+          "time": "2026-05-10",
+          "open": 349.0,
+          "high": 354.0,
+          "low": 344.0,
+          "close": 349.0,
+          "volume": 149000
+        },
+        {
+          "time": "2026-05-11",
+          "open": 350.0,
+          "high": 355.0,
+          "low": 345.0,
+          "close": 350.0,
+          "volume": 150000
+        },
+        {
+          "time": "2026-05-12",
+          "open": 351.0,
+          "high": 356.0,
+          "low": 346.0,
+          "close": 351.0,
+          "volume": 151000
+        },
+        {
+          "time": "2026-05-13",
+          "open": 352.0,
+          "high": 357.0,
+          "low": 347.0,
+          "close": 352.0,
+          "volume": 152000
+        },
+        {
+          "time": "2026-05-14",
+          "open": 353.0,
+          "high": 358.0,
+          "low": 348.0,
+          "close": 353.0,
+          "volume": 153000
+        },
+        {
+          "time": "2026-05-15",
+          "open": 354.0,
+          "high": 359.0,
+          "low": 349.0,
+          "close": 354.0,
+          "volume": 154000
+        },
+        {
+          "time": "2026-05-16",
+          "open": 355.0,
+          "high": 360.0,
+          "low": 350.0,
+          "close": 355.0,
+          "volume": 155000
+        },
+        {
+          "time": "2026-05-17",
+          "open": 356.0,
+          "high": 361.0,
+          "low": 351.0,
+          "close": 356.0,
+          "volume": 156000
+        },
+        {
+          "time": "2026-05-18",
+          "open": 357.0,
+          "high": 362.0,
+          "low": 352.0,
+          "close": 357.0,
+          "volume": 157000
+        },
+        {
+          "time": "2026-05-19",
+          "open": 358.0,
+          "high": 363.0,
+          "low": 353.0,
+          "close": 358.0,
+          "volume": 158000
+        },
+        {
+          "time": "2026-05-20",
+          "open": 359.0,
+          "high": 364.0,
+          "low": 354.0,
+          "close": 359.0,
+          "volume": 159000
+        }
+      ]
+    }
+  }
+}
